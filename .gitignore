@@ -1,0 +1,12 @@
+# cache
+.idea/
+.venv/
+
+# dataset since it is large, smaller one is included
+dataset*
+
+# Still working on these
+train.ipynb
+main.py
+
+
