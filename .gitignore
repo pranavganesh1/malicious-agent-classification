@@ -1,12 +1,14 @@
 # cache
 .idea/
 .venv/
+__pycache__/
 
 # dataset since it is large, smaller one is included
-dataset*
+*.h5
+*.csv
 
-# Still working on these
-train.ipynb
-main.py
+# Unnecessary models
+*_final.pth
+
 
 

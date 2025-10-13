@@ -13,7 +13,7 @@ TIMESTEPS = int(T_FINAL / DT)
 NUM_TRAJECTORIES = 6000
 MALICIOUS_RANGE = range(0, 6)
 
-np.random.seed(72)
+np.random.seed(28)
 
 def generate_adjacency(num_robots, connection_prob=0.4):
     A = (np.random.rand(num_robots, num_robots) < connection_prob).astype(float)
@@ -86,7 +86,7 @@ def main():
     dataset, labels = generate_dataset() # add parameter n_samples if needed which is number of samples to generate
     labels_array = np.array(labels)
 
-    with open("dataset.csv", "w", newline="") as f:
+    with open("val_dataset.csv", "w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["pos", "vel", "fft_amp", "labels"])
         for (pos, vel, fft_amp), label in zip(dataset, labels):
@@ -97,7 +97,7 @@ def main():
                 label.tolist()
             ])
 
-    with h5py.File("dataset.h5", "w") as f:
+    with h5py.File("val_dataset.h5", "w") as f:
         dataset_group = f.create_group("dataset")
         labels_group = f.create_group("labels")
 
