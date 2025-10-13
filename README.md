@@ -95,7 +95,7 @@ Two methods were used to train this model
 ### The hybrid LSTM architecture network
 
 ![LSTM architecture](images/lstm-arch.png)
-
+<!-- 
 ## Results
 The saved models were tested on a completely new generated dataset of 2000 samples
 
@@ -164,4 +164,4 @@ The saved models were tested on a completely new generated dataset of 2000 sampl
     Precision vs recall
     ![Precision recall curve](images/lstm_precision_recall_curve.png)
 
----
+--- -->

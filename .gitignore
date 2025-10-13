@@ -10,5 +10,11 @@ __pycache__/
 # Unnecessary models
 *_final.pth
 
+# doc
+doc.md
+*.pdf
+*.pptx
 
-
+#zip
+*.zip
+malicious-agent-classification-code
